@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обзор популярных казино игр: выигрыши, стратегии и советы</title>
+    <meta name="description" content="Comprehensive reviews of popular casino games. Learn rules, strategies, and find the best places to play online casino games safely.">
+    <meta name="keywords" content="casino games, online casino, slots, blackjack, roulette, poker, baccarat, craps, game rules, casino reviews">
+    <meta name="author" content="Casino Games Reviewer">
+    <meta property="og:title" content="Обзор популярных казино игр: выигрыши, стратегии и советы">
+    <meta property="og:description" content="Comprehensive reviews of popular casino games. Learn rules, strategies, and find the best places to play.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourusername.github.io">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Casino Games Reviewer">
+    <meta name="twitter:description" content="Expert reviews of casino games and where to play them safely">
+    <link rel="canonical" href="https://yourusername.github.io">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#1a365d",
+                        secondary: "#2d3748",
+                        accent: "#c53030",
+                        gold: "#d4af37"
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                        'serif': ['Playfair Display', 'Georgia', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://picsum.photos/64?random=999">
+</head>
+<body class="min-h-screen bg-gradient-to-b from-gray-50 to-gray-100 font-sans text-gray-800">
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-r from-primary to-accent rounded-lg flex items-center justify-center">
+                        <i class="fas fa-dice text-white text-xl"></i>
+                    </div>
+                    <h1 class="text-2xl font-bold text-primary font-serif">Казино<span class="text-accent">Обзор</span></h1>
+                </div>
+                <ul id="nav-list" class="hidden md:flex space-x-8"></ul>
+                <button id="mobile-menu-btn" class="md:hidden text-gray-600 hover:text-primary">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            <div id="mobile-menu" class="md:hidden mt-4 hidden">
+                <ul id="mobile-nav-list" class="space-y-4"></ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-primary to-secondary text-white py-16 md:py-24">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 font-serif">Обзор популярных казино игр</h2>
+                <p class="text-xl mb-8 opacity-90">Изучайте правила, стратегии и находите лучшие места для игры в популярные онлайн-казино игры</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#games" class="bg-accent hover:bg-red-700 text-white font-semibold py-3 px-8 rounded-lg transition duration-300 transform hover:scale-105">
+                        <i class="fas fa-gamepad mr-2"></i>Выбор игры
+                    </a>
+                    <button id="play-now-btn" class="bg-gold hover:bg-yellow-600 text-gray-900 font-semibold py-3 px-8 rounded-lg transition duration-300 transform hover:scale-105">
+                        <i class="fas fa-play-circle mr-2"></i>Играйте сейчас
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12">
+        <!-- Games Grid -->
+        <section id="games" class="mb-16">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4 font-serif">Популярные игры онлайн-казино</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Нажмите на любую игру, чтобы ознакомиться с подробными правилами, стратегиями и отзывами экспертов</p>
+            </div>
+            <div id="games-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="bg-gradient-to-r from-primary to-secondary rounded-2xl p-8 md:p-12 text-white mb-16">
+            <div class="max-w-3xl mx-auto text-center">
+                <h3 class="text-3xl font-bold mb-6 font-serif">Готовы играть?</h3>
+                <p class="text-xl mb-8 opacity-90">Присоединяйтесь к тысячам игроков, которые наслаждаются этими играми в нашем рекомендованном казино. Получите эксклюзивные бонусы и безопасный игровой опыт.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button id="cta-play-btn" class="bg-gold hover:bg-yellow-600 text-gray-900 font-semibold py-4 px-10 rounded-lg text-lg transition duration-300 transform hover:scale-105">
+                        <i class="fas fa-crown mr-2"></i>Получить бонус!
+                    </button>
+                    <button id="learn-more-btn" class="bg-transparent border-2 border-white hover:bg-white hover:text-primary text-white font-semibold py-4 px-10 rounded-lg text-lg transition duration-300">
+                        Читать далее
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-primary mb-8 text-center font-serif">Часто задаваемые вопросы</h2>
+            <div id="faq-list" class="max-w-3xl mx-auto space-y-4"></div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-r from-primary to-accent rounded-lg flex items-center justify-center">
+                            <i class="fas fa-dice text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold font-serif">Casino<span class="text-accent">Reviewer</span></h3>
+                    </div>
+                    <p class="text-gray-400">Обзоры экспертов и руководства по играм в казино. Бонусы казино 2026.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Сылки</h4>
+                    <ul id="footer-links-1" class="space-y-2"></ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Игры</h4>
+                    <ul id="footer-links-2" class="space-y-2"></ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Legal</h4>
+                    <ul id="footer-links-3" class="space-y-2"></ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p class="mb-4">©Все права защищены. Исключительно в развлекательных целях.</p>
+                <p class="text-sm">Для участия в игре необходимо быть старше 18 лет. Пожалуйста, подходите к игре ответственно. <a href="#responsible" class="text-accent hover:text-gold">Responsible Gaming</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Game Detail Modal -->
+    <div id="game-modal" class="fixed inset-0 bg-black bg-opacity-75 z-50 hidden overflow-y-auto">
+        <div class="min-h-screen px-4 py-8">
+            <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-2xl">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-6">
+                        <div>
+                            <h3 id="modal-title" class="text-3xl font-bold text-primary font-serif"></h3>
+                            <p id="modal-subtitle" class="text-gray-600 mt-2"></p>
+                        </div>
+                        <button id="close-modal" class="text-gray-500 hover:text-gray-700 text-2xl">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div id="modal-content" class="prose max-w-none"></div>
+                    <div class="mt-8 p-6 bg-gradient-to-r from-primary to-secondary rounded-xl text-white">
+                        <h4 class="text-2xl font-bold mb-4 font-serif">Ready to Play <span id="modal-game-name"></span>?</h4>
+                        <p class="mb-6">Присоединяйтесь к нашему рекомендованному казино и получайте эксклюзивные бонусы, чтобы начать играть в эту игру уже сегодня!</p>
+                        <button id="modal-play-btn" class="bg-gold hover:bg-yellow-600 text-gray-900 font-semibold py-3 px-8 rounded-lg transition duration-300 transform hover:scale-105">
+                            <i class="fas fa-play-circle mr-2"></i>Получите бонус сейчас!
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Play Now Modal -->
+    <div id="play-modal" class="fixed inset-0 bg-black bg-opacity-75 z-50 hidden">
+        <div class="min-h-screen flex items-center justify-center px-4">
+            <div class="max-w-md w-full bg-white rounded-2xl shadow-2xl p-8">
+                <div class="text-center mb-6">
+                    <div class="w-16 h-16 bg-gradient-to-r from-primary to-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-crown text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary font-serif">Играть в Казино игры</h3>
+                    <p class="text-gray-600 mt-2">Вы будете перенаправлены к нашему рекомендованному партнеру казино</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="p-4 bg-gray-50 rounded-lg">
+                        <p class="font-semibold text-primary">🎁 Эксклюзивное бонусное предложение:</p>
+                        <p class="text-gray-700 mt-1">Получите 100% бонус до 500 долларов + 50 бесплатных вращений на свой первый депозит!</p>
+                    </div>
+                    <div class="p-4 bg-gray-50 rounded-lg">
+                        <p class="font-semibold text-primary">✅ Что вы получаете:</p>
+                        <ul class="text-gray-700 mt-1 space-y-1">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Лицензированное казино</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Безопасные способы оплаты</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Круглосуточная поддержка клиентов</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Все доступные игры</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mt-8 space-y-4">
+                    <button id="confirm-play-btn" class="w-full bg-gradient-to-r from-primary to-accent hover:opacity-90 text-white font-semibold py-3 px-6 rounded-lg transition duration-300">
+                        <i class="fas fa-external-link-alt mr-2"></i>Продолжить в казино
+                    </button>
+                    <button id="close-play-modal" class="w-full border-2 border-gray-300 hover:border-primary text-gray-700 hover:text-primary font-semibold py-3 px-6 rounded-lg transition duration-300">
+                        Возможно позже
+                    </button>
+                </div>
+                <p class="text-xs text-gray-500 text-center mt-6">Нажимая "Продолжить", вы подтверждаете, что вам больше 18 лет и вы согласны с условиями. Играйте ответственно.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Data Layer - All content centralized
+        const navigationItems = [
+            { "label": "Home", "href": "#home", "icon": "fas fa-home" },
+            { "label": "Games", "href": "#games", "icon": "fas fa-gamepad" },
+            
+        ];
+
+        const casinoGames = [
+            {
+                "id": "blackjack",
+                "title": "Блэкджек",
+                "subtitle": "21 очко",
+                "description": "Обыграйте дилера, не набрав больше 21 очка. Самая популярная карточная игра в казино по всему миру.",
+                "image": "https://picsum.photos/400/300?random=101",
+                "alt": "Стол для блэкджека с картами и фишками",
+                "difficulty": "Средне",
+                "houseEdge": "0.5%",
+                "popularity": "95%",
+                "rules": "<h4 class=\"text-xl font-bold text-primary mb-3\">Основные правила</h4><p>В блэкджек играют одной или несколькими колодами из 52 карт. Цель состоит в том, чтобы обыграть дилера, имея на руках сумму, близкую к 21 очку, но не превышающую ее.</p><ul class=\"list-disc pl-5 mt-3 space-y-2\"><li>Карты от 2 до 10 — соответствуют своему номиналу (например, 4 — 4 очка, 6 — 6 очков и т. д.).</li><li>Валет (J), дама (Q), король (K) — каждая карта даёт 10 очков. Эти карты часто называют «десятками».</li><li>Туз может принимать два значения: 1 или 11 очков — на выбор игрока. Обычно туз считается за 11, но если при таком подсчёте сумма очков в руке превышает 21, то туз считается за 1</li><li>Дилер обязан брать карты, если значение его руки меньше 17, и останавливаться, если сумма очков достигает 17 и более.</li><li>Выигрыш в блэкджек (туз + карта номиналом 10) составляет 3:2</li></ul><h4 class=\"text-xl font-bold text-primary mt-6 mb-3\">Базовая стратегия</h4><p>Всегда делите тузы и 8 очков. Никогда не делите 10 очков. Удваивайте ставку на 11 против 2-10 у дилера. Ставьте на 17 или выше.</p>"
+            },
+            {
+                "id": "roulette",
+                "title": "Рулетка",
+                "subtitle": "Колесо фортуны",
+                "description": "Делайте ставки на числа, цвета или секции колеса рулетки. Простая, но увлекательная азартная игра.",
+                "image": "https://picsum.photos/400/300?random=102",
+                "alt": "Roulette wheel with ball",
+                "difficulty": "Легко",
+                "houseEdge": "2.7%",
+                "popularity": "90%",
+                "rules": "<h4 class=\"text-xl font-bold text-primary mb-3\">Основные правила</h4><p>В рулетке есть вращающееся колесо с пронумерованными ячейками и маленький шарик. Игроки делают ставки на то, куда упадет шарик.</p><ul class=\"list-disc pl-5 mt-3 space-y-2\"><li>В европейской рулетке 37 карманов (0-36)</li><li>В американской рулетке 38 карманов (0, 00, 1-36)</li><li>Ставки на аутсайдерах (красное/черное, чет/нечет) оплачиваются со счетом 1:1</li><li>Ставки на один номер оплачиваются в соотношении 35:1</li><li>Ставки на два номера оплачиваются в соотношении 17:1</li></ul><h4 class=\"text-xl font-bold text-primary mt-6 mb-3\">Совет</h4><p>Делайте ставки на аутсайдеров, чтобы получить лучшие коэффициенты. В европейской рулетке преимущество казино больше, чем в американской. Управляйте своим банкроллом, делая ставки одинакового размера.</p>"
+            },
+            {
+                "id": "slots",
+                "title": "Слоты",
+                "subtitle": "Однорукий бандит",
+                "description": "Современные видеослоты с захватывающей тематикой, бонусными раундами и прогрессивными джекпотами.",
+                "image": "https://picsum.photos/400/300?random=103",
+                "alt": "Slot machine with colorful symbols",
+                "difficulty": "Очень легко",
+                "houseEdge": "2-10%",
+                "popularity": "98%",
+                "rules": "<h4 class=\"text-xl font-bold text-primary mb-3\">Как играть</h4><p>Игровые автоматы - это самые простые игры в казино. Просто вращайте барабаны и подбирайте символы на линиях выплат.</p><ul class=\"list-disc pl-5 mt-3 space-y-2\"><li>Выберите сумму своей ставки на спин</li><li>Выберите количество линий выплат для активации</li><li>Нажмите кнопку Вращать или воспользуйтесь функцией автоигры</li><li>Соберите необходимую комбинацию чтобы выйграть</li><li>Одни символы заменяют другие</li><li>Оприделенные символы запускают бонусные раунды</li></ul><h4 class=\"text-xl font-bold text-primary mt-6 mb-3\">Советы для игроков</h4><p>Всегда сначала проверяйте таблицу выплат. Ищите игры с высоким коэффициентом возврата (Return to Player). Прогрессивные слоты предлагают джекпоты, которые меняют жизнь, но имеют более низкий коэффициент возврата.</p>"
+            },
+            {
+                "id": "poker",
+                "title": "Онлайн-покер",
+                "subtitle": "Покер",
+                "description": "Стратегические решения влияют на ваш выигрыш в этой популярной игре.",
+                "image": "https://picsum.photos/400/300?random=104",
+                "alt": "Video poker machine screen",
+                "difficulty": "Сложно",
+                "houseEdge": "0.5-5%",
+                "popularity": "85%",
+                "rules": "<h4 class=\"text-xl font-bold text-primary mb-3\">Правила игры</h4><p>Видеопокер сочетает в себе элементы игровых автоматов и пятикарточного дро-покера. Соберите наилучшую комбинацию из ваших карт.</p><ul class=\"list-disc pl-5 mt-3 space-y-2\"><li>Изначально вам раздается 5 карт</li><li>Выберите, какие карты оставить себе, а какие сбросить</li><li>Получите запасные карточки для сброса</li><li>Финальная раздача определяет выплату</li><li>Джекпот на флеш-рояль (обычно 800:1)</li></ul><h4 class=\"text-xl font-bold text-primary mt-6 mb-3\">Оптимальная стратегия</h4><p>Всегда проводите розыгрыши флеш-рояля. Держите высокие пары над низкими.</p>"
+            },
+            {
+                "id": "baccarat",
+                "title": "Баккара",
+                "subtitle": "Punto Banco",
+                "description": "Элегантная карточная игра, в которой вы ставите на игрока, Банкира или ничью. Популярна на азиатских рынках и в залах для хайроллеров.",
+                "image": "https://picsum.photos/400/300?random=105",
+                "alt": "Baccarat table layout",
+                "difficulty": "Легко",
+                "houseEdge": "1.06%",
+                "popularity": "80%",
+                "rules": "<h4 class=\"text-xl font-bold text-primary mb-3\">Основные правила</h4><p>Баккара - это карточная игра для сравнения, в которую играют двумя руками: \"Player\" и \"Banker\". Вы делаете ставку на то, какая рука выиграет.</p><ul class=\"list-disc pl-5 mt-3 space-y-2\"><li>Карты 2-9 имеют номинальную стоимость</li><li>10, J, Q, K равны 0</li><li>Тузы стоят 1</li><li>Учитывается только последняя цифра от общего числа (15 = 5)</li><li>Естественный выигрыш с 8 или 9 очками</li><li>Ставка на банкира облагается комиссией в размере 5% от суммы выигрыша</li></ul><h4 class=\"text-xl font-bold text-primary mt-6 mb-3\">Стратегия</h4><p>Всегда делайте ставку на банкира (наименьшее преимущество казино). Избегайте ставок на ничью (при большом преимуществе игрока). Следите за раскладами, но помните, что каждая раздача независима.</p>"
+            },
+            {
+                "id": "craps",
+                "title": "Игра в кости",
+                "subtitle": "Dice Game",
+                "description": "Динамичная игра в кости со сложными вариантами ставок и захватывающей атмосферой за столом.",
+                "image": "https://picsum.photos/400/300?random=106",
+                "alt": "Craps table with dice",
+                "difficulty": "Сложно",
+                "houseEdge": "1.4%",
+                "popularity": "75%",
+                "rules": "<h4 class=\"text-xl font-bold text-primary mb-3\">Основные правила</h4><p>В крэпс играют двумя игральными костями. Игроки делают ставки на результат броска или серии бросков.</p><ul class=\"list-disc pl-5 mt-3 space-y-2\"><li>Крупье бросает кости</li><li>7 или 11 при первом броске = победа на линию</li><li>2, 3 или 12 при первом броске = проигрыш на линии</li><li>Любое другое число становится следующим очком \"point\"</li><li>Бросающий продолжает бросать, пока не выбьет точку или 7</li><li>Когда после установления точки выпадает 7 — это называется «seven-out» (выбивание семерки)</li></ul><h4 class=\"text-xl font-bold text-primary mt-6 mb-3\">Ставьте разумно</h4><p>Учитывайте коэффициенты, стоящие за вашими ставками. Избегайте предлагаемых ставок в центре стола.</p>"
+            }
+        ];
+
+        const faqItems = [
+            {
+                "question": "Честны ли игры в онлайн-казино?",
+                "answer": "Да, лицензированные онлайн-казино используют генераторы случайных чисел (ГСЧ), которые регулярно проверяются независимыми агентствами по тестированию, такими как eCOGRA, iTech Labs и GLI, для обеспечения честности и случайности."
+            },
+            {
+                "question": "Каков возраст, с которого разрешается играть в азартные игры?",
+                "answer": "Возраст, разрешенный для участия в азартных играх, варьируется в зависимости от юрисдикции, но обычно составляет 18 или 21 год. Всегда проверяйте местные законы, прежде чем играть в любом онлайн-казино."
+            },
+            {
+                "question": "Могу ли я играть бесплатно?",
+                "answer": "Большинство онлайн-казино предлагают демо-версии своих игр, в которые вы можете играть бесплатно, не рискуя реальными деньгами. Это отличный способ изучить правила и попрактиковаться в стратегиях."
+            },
+            {
+                "question": "Какие способы оплаты доступны?",
+                "answer": "Авторитетные казино предлагают различные способы оплаты, включая кредитные/дебетовые карты, электронные кошельки (PayPal, Skrill, Neteller), банковские переводы, а иногда и криптовалюты."
+            },
+            {
+                "question": "Как я узнаю, безопасно ли казино?",
+                "answer": "Ищите действующие лицензии на азартные игры от авторитетных органов, таких как UKGC, MGA или Гибралтар. Также проверьте наличие SSL-шифрования, положительных отзывов и инструментов для ответственной игры."
+            }
+        ];
+
+        const footerLinks1 = [
+            { "label": "Home", "href": "#home" },
+            { "label": "Game Reviews", "href": "#games" },
+            { "label": "Strategies Guide", "href": "#strategies" },
+            { "label": "About Us", "href": "#about" },
+            { "label": "Contact", "href": "#contact" }
+        ];
+
+        const footerLinks2 = [
+            { "label": "Blackjack", "href": "#blackjack" },
+            { "label": "Roulette", "href": "#roulette" },
+            { "label": "Slots", "href": "#slots" },
+            { "label": "Poker", "href": "#poker" },
+            { "label": "Baccarat", "href": "#baccarat" },
+            { "label": "Craps", "href": "#craps" }
+        ];
+
+        const footerLinks3 = [
+            { "label": "Privacy Policy", "href": "#privacy" },
+            { "label": "Terms of Service", "href": "#terms" },
+            { "label": "Responsible Gaming", "href": "#responsible" },
+            { "label": "Cookie Policy", "href": "#cookies" },
+            { "label": "Disclaimer", "href": "#disclaimer" }
+        ];
+
+        // Reusable Render Functions
+        function renderNavItems(items) {
+            return items.map(item => 
+                `<li><a href="${item.href}" class="text-gray-700 hover:text-primary font-medium transition duration-300"><i class="${item.icon} mr-2"></i>${item.label}</a></li>`
+            ).join("");
+        }
+
+        function renderGameCards(games) {
+            return games.map(game => `
+                <article class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="relative">
+                        <img src="${game.image}" alt="${game.alt}" class="w-full h-48 object-cover" loading="lazy">
+                        <div class="absolute top-4 right-4 bg-primary text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            ${game.difficulty}
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-primary mb-2 font-serif">${game.title}</h3>
+                        <p class="text-gray-600 mb-3">${game.subtitle}</p>
+                        <p class="text-gray-700 mb-4">${game.description}</p>
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div class="text-center p-3 bg-gray-50 rounded-lg">
+                                <p class="text-sm text-gray-600">House Edge</p>
+                                <p class="text-lg font-bold text-primary">${game.houseEdge}</p>
+                            </div>
+                            <div class="text-center p-3 bg-gray-50 rounded-lg">
+                                <p class="text-sm text-gray-600">Popularity</p>
+                                <p class="text-lg font-bold text-primary">${game.popularity}</p>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <button class="view-game-btn bg-primary hover:bg-secondary text-white font-semibold py-2 px-6 rounded-lg transition duration-300" data-game-id="${game.id}">
+                                <i class="fas fa-book-open mr-2"></i>Читать правила
+                            </button>
+                            <button class="play-game-btn bg-gradient-to-r from-accent to-red-600 hover:opacity-90 text-white font-semibold py-2 px-6 rounded-lg transition duration-300" data-game-name="${game.title}">
+                                <i class="fas fa-play mr-2"></i>Играть
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            `).join("");
+        }
+
+        function renderFAQItems(items) {
+            return items.map((item, index) => `
+                <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <button class="faq-question w-full text-left p-6 font-semibold text-lg text-primary hover:bg-gray-50 transition duration-300 flex justify-between items-center" data-index="${index}">
+                        <span>${item.question}</span>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6 text-gray-700">
+                        ${item.answer}
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        function renderFooterLinks(items) {
+            return items.map(item => 
+                `<li><a href="${item.href}" class="text-gray-400 hover:text-gold transition duration-300">${item.label}</a></li>`
+            ).join("");
+        }
+
+        // Initialize Page
+        document.addEventListener("DOMContentLoaded", function() {
+            // Render navigation
+            document.getElementById("nav-list").innerHTML = renderNavItems(navigationItems);
+            document.getElementById("mobile-nav-list").innerHTML = renderNavItems(navigationItems);
+            
+            // Render games grid
+            document.getElementById("games-grid").innerHTML = renderGameCards(casinoGames);
+            
+            // Render FAQ
+            document.getElementById("faq-list").innerHTML = renderFAQItems(faqItems);
+            
+            // Render footer links
+            document.getElementById("footer-links-1").innerHTML = renderFooterLinks(footerLinks1);
+            document.getElementById("footer-links-2").innerHTML = renderFooterLinks(footerLinks2);
+            document.getElementById("footer-links-3").innerHTML = renderFooterLinks(footerLinks3);
+            
+            // Mobile menu toggle
+            document.getElementById("mobile-menu-btn").addEventListener("click", function() {
+                const menu = document.getElementById("mobile-menu");
+                menu.classList.toggle("hidden");
+            });
+            
+            // FAQ accordion functionality
+            document.querySelectorAll(".faq-question").forEach(button => {
+                button.addEventListener("click", function() {
+                    const answer = this.nextElementSibling;
+                    const icon = this.querySelector("i");
+                    
+                    // Toggle current answer
+                    answer.classList.toggle("hidden");
+                    icon.classList.toggle("rotate-180");
+                    
+                    // Close other answers
+                    document.querySelectorAll(".faq-question").forEach(otherBtn => {
+                        if (otherBtn !== this) {
+                            otherBtn.nextElementSibling.classList.add("hidden");
+                            otherBtn.querySelector("i").classList.remove("rotate-180");
+                        }
+                    });
+                });
+            });
+            
+            // Game modal functionality
+            document.querySelectorAll(".view-game-btn").forEach(button => {
+                button.addEventListener("click", function() {
+                    const gameId = this.getAttribute("data-game-id");
+                    const game = casinoGames.find(g => g.id === gameId);
+                    
+                    if (game) {
+                        document.getElementById("modal-title").textContent = game.title;
+                        document.getElementById("modal-subtitle").textContent = game.subtitle;
+                        document.getElementById("modal-game-name").textContent = game.title;
+                        document.getElementById("modal-content").innerHTML = game.rules;
+                        
+                        document.getElementById("game-modal").classList.remove("hidden");
+                        document.body.style.overflow = "hidden";
+                    }
+                });
+            });
+            
+            // Play buttons functionality
+            const playButtons = [
+                document.getElementById("play-now-btn"),
+                document.getElementById("cta-play-btn"),
+                document.getElementById("modal-play-btn")
+            ];
+            
+            playButtons.forEach(btn => {
+                if (btn) {
+                    btn.addEventListener("click", function() {
+                        document.getElementById("play-modal").classList.remove("hidden");
+                        document.body.style.overflow = "hidden";
+                    });
+                }
+            });
+            
+            // Game-specific play buttons
+            document.querySelectorAll(".play-game-btn").forEach(button => {
+                button.addEventListener("click", function() {
+                    const gameName = this.getAttribute("data-game-name");
+                    document.getElementById("play-modal").classList.remove("hidden");
+                    document.body.style.overflow = "hidden";
+                });
+            });
+            
+            // Close modal buttons
+            document.getElementById("close-modal").addEventListener("click", closeGameModal);
+            document.getElementById("close-play-modal").addEventListener("click", closePlayModal);
+            document.getElementById("confirm-play-btn").addEventListener("click", function() {
+                alert("You would be redirected to the casino website. Replace this URL with your actual casino link.");
+                closePlayModal();
+            });
+            
+            // Learn more button
+            document.getElementById("learn-more-btn").addEventListener("click", function() {
+                document.getElementById("games").scrollIntoView({ behavior: "smooth" });
+            });
+            
+            // Close modals on outside click
+            window.addEventListener("click", function(event) {
+                if (event.target.id === "game-modal") {
+                    closeGameModal();
+                }
+                if (event.target.id === "play-modal") {
+                    closePlayModal();
+                }
+            });
+            
+            // Smooth scrolling for navigation links
+            document.addEventListener("click", function(event) {
+                if (event.target.matches("a[href^='#']") || event.target.closest("a[href^='#']")) {
+                    event.preventDefault();
+                    const targetId = event.target.getAttribute("href") || event.target.closest("a").getAttribute("href");
+                    if (targetId && targetId !== "#") {
+                        const targetElement = document.querySelector(targetId);
+                        if (targetElement) {
+                            targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+                            // Close mobile menu if open
+                            document.getElementById("mobile-menu").classList.add("hidden");
+                        }
+                    }
+                }
+            });
+            
+            // Schema markup for SEO
+            const schemaScript = document.createElement("script");
+            schemaScript.type = "application/ld+json";
+            schemaScript.textContent = JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "WebSite",
+                "name": "Casino Games Reviewer",
+                "description": "Expert reviews and guides for popular casino games",
+                "url": "https://yourusername.github.io",
+                "potentialAction": {
+                    "@type": "SearchAction",
+                    "target": "https://yourusername.github.io/search?q={search_term_string}",
+                    "query-input": "required name=search_term_string"
+                }
+            });
+            document.head.appendChild(schemaScript);
+        });
+        
+        function closeGameModal() {
+            document.getElementById("game-modal").classList.add("hidden");
+            document.body.style.overflow = "auto";
+        }
+        
+        function closePlayModal() {
+            document.getElementById("play-modal").classList.add("hidden");
+            document.body.style.overflow = "auto";
+        }
+    </script>
+    
+    <!-- Schema Markup for Games -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "itemListElement": [
+            {
+                "@type": "Game",
+                "position": 1,
+                "name": "Blackjack",
+                "description": "Card game where players try to get as close to 21 as possible without going over",
+                "gameLocation": "Casino table games section"
+            },
+            {
+                "@type": "Game",
+                "position": 2,
+                "name": "Roulette",
+                "description": "Betting game where players wager on where a ball will land on a spinning wheel",
+                "gameLocation": "Casino table games section"
+            },
+            {
+                "@type": "Game",
+                "position": 3,
+                "name": "Slot Machines",
+                "description": "Electronic gaming machines with spinning reels and various symbols",
+                "gameLocation": "Casino slot machine area"
+            },
+            {
+                "@type": "Game",
+                "position": 4,
+                "name": "Video Poker",
+                "description": "Electronic poker game where players try to make the best poker hand",
+                "gameLocation": "Casino electronic games section"
+            },
+            {
+                "@type": "Game",
+                "position": 5,
+                "name": "Baccarat",
+                "description": "Card game comparing hands between player and banker",
+                "gameLocation": "Casino table games section"
+            },
+            {
+                "@type": "Game",
+                "position": 6,
+                "name": "Craps",
+                "description": "Dice game where players bet on the outcome of rolls",
+                "gameLocation": "Casino table games section"
+            }
+        ]
+    }
+    </script>
+</body>
+</html>
